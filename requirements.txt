@@ -2,5 +2,6 @@ streamlit>=1.40
 google-genai>=1.0
 pypdf>=5.0
 python-dotenv>=1.0
+numpy>=1.26
 # Optional, only if LLM_PROVIDER=claude:
 # anthropic>=0.40
